@@ -1,1 +1,1 @@
-home
+Welcome to the Earth-205-aiyoshizawa wiki!
