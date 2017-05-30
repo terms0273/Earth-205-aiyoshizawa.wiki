@@ -12,5 +12,5 @@
 ## 機能
 * [ログイン・ログアウト](https://github.com/terms0273/Earth-205-aiyoshizawa/wiki/%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E3%83%BB%E3%83%AD%E3%82%B0%E3%82%A2%E3%82%A6%E3%83%88)
 * [ユーザー作成](https://github.com/terms0273/Earth-205-aiyoshizawa/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E4%BD%9C%E6%88%90)
-* [ユーザー編集](#)
+* [ユーザー編集](https://github.com/terms0273/Earth-205-aiyoshizawa/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E7%B7%A8%E9%9B%86)
 * [ユーザー削除](#)
